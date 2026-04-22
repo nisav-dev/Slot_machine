@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מכונת מזל</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="casino-bg">
+    <div class="machine">
+
+      <!-- כותרת -->
+      <div class="machine-top">
+        <div class="lights-row">
+          <span class="light"></span><span class="light"></span><span class="light"></span>
+          <span class="light"></span><span class="light"></span><span class="light"></span>
+          <span class="light"></span><span class="light"></span><span class="light"></span>
+        </div>
+        <h1 class="machine-title">🎰 LUCKY SLOTS 🎰</h1>
+        <div class="lights-row">
+          <span class="light"></span><span class="light"></span><span class="light"></span>
+          <span class="light"></span><span class="light"></span><span class="light"></span>
+          <span class="light"></span><span class="light"></span><span class="light"></span>
+        </div>
+      </div>
+
+      <!-- מסך גלגלים -->
+      <div class="screen">
+        <div class="win-banner" id="winBanner"></div>
+
+        <div class="reels-area">
+          <div class="reels-container">
+            <div class="reel-wrapper">
+              <div class="reel" id="reel1">
+                <div class="reel-strip" id="strip1"></div>
+              </div>
+              <div class="reel-fade-top"></div>
+              <div class="reel-fade-bottom"></div>
+            </div>
+            <div class="reel-divider"></div>
+            <div class="reel-wrapper">
+              <div class="reel" id="reel2">
+                <div class="reel-strip" id="strip2"></div>
+              </div>
+              <div class="reel-fade-top"></div>
+              <div class="reel-fade-bottom"></div>
+            </div>
+            <div class="reel-divider"></div>
+            <div class="reel-wrapper">
+              <div class="reel" id="reel3">
+                <div class="reel-strip" id="strip3"></div>
+              </div>
+              <div class="reel-fade-top"></div>
+              <div class="reel-fade-bottom"></div>
+            </div>
+          </div>
+          <div class="payline-line"></div>
+          <div class="payline-label">PAYLINE</div>
+        </div>
+      </div>
+
+      <!-- פאנל מידע -->
+      <div class="info-panel">
+        <div class="info-cell">
+          <span class="info-label">יתרה</span>
+          <div class="info-amount">
+            <span class="info-num" id="balance">1000</span>
+            <span class="info-sym">₪</span>
+          </div>
+        </div>
+        <div class="info-sep"></div>
+        <div class="info-cell info-cell--bet">
+          <span class="info-label">הימור</span>
+          <div class="bet-row">
+            <button class="bet-btn" id="betDown">−</button>
+            <span class="info-num" id="bet">10</span>
+            <button class="bet-btn" id="betUp">+</button>
+          </div>
+          <button class="max-btn" id="maxBet">MAX</button>
+        </div>
+        <div class="info-sep"></div>
+        <div class="info-cell">
+          <span class="info-label">זכייה</span>
+          <div class="info-amount">
+            <span class="info-num info-num--win" id="lastWin">0</span>
+            <span class="info-sym info-sym--win">₪</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- כפתור ספין -->
+      <div class="controls">
+        <button class="spin-btn" id="spinBtn">
+          <span class="spin-inner">
+            <span class="spin-text">SPIN</span>
+            <span class="spin-sub">לחץ SPACE</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- טבלת תשלומים -->
+      <details class="paytable">
+        <summary class="paytable-toggle">טבלת תשלומים ▾</summary>
+        <div class="paytable-body">
+          <div class="pay-row"><span class="pay-syms">💎 💎 💎</span><span class="pay-mult">× 50</span></div>
+          <div class="pay-row"><span class="pay-syms">7️⃣ 7️⃣ 7️⃣</span><span class="pay-mult">× 30</span></div>
+          <div class="pay-row"><span class="pay-syms">🍀 🍀 🍀</span><span class="pay-mult">× 20</span></div>
+          <div class="pay-row"><span class="pay-syms">⭐ ⭐ ⭐</span><span class="pay-mult">× 15</span></div>
+          <div class="pay-row"><span class="pay-syms">🍇 🍇 🍇</span><span class="pay-mult">× 10</span></div>
+          <div class="pay-row"><span class="pay-syms">🍋 🍋 🍋</span><span class="pay-mult">× 8</span></div>
+          <div class="pay-row"><span class="pay-syms">🍒 🍒 🍒</span><span class="pay-mult">× 5</span></div>
+          <div class="pay-row pay-row--last"><span class="pay-syms">כל 2 זהים</span><span class="pay-mult">× 2</span></div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
